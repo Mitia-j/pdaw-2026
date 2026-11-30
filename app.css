@@ -153,7 +153,7 @@ a {
 #game-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 550px));
-    gap: 1.5em;
+    gap: 2.5em;
     justify-content: center;
     align-items: center;
     padding: 30px 5em 1em 5em;
@@ -200,7 +200,7 @@ a {
 #rev-block {
     display: flex;
     flex-direction: column;
-    gap: 3em;
+    gap: 1.5em;
     justify-content: center;
     align-items: center;
     padding: 0 1em 2em 1em;
@@ -222,7 +222,7 @@ a {
 }
 
 #reviews img {
-    width: 300px;
+    width: 400px;
 }
 /*---------------*/
 
@@ -395,9 +395,11 @@ footer ul li {
         width: auto;
         transform: translateX(-34%);
     }
+    /*---------------*/
 
 
 
+    /*New releases section*/    
     #new-rel {
         background-color: #FFE1A6;
         padding: 0 10%;
@@ -413,7 +415,7 @@ footer ul li {
     #subt {
         display: flex;
         justify-content: center;
-        padding-bottom: 50px;
+        padding-bottom: 1em;
     }
 
     #game-cards {
@@ -442,9 +444,11 @@ footer ul li {
         justify-content: start;
         margin: 0;
     }
+    /*---------------*/
 
 
 
+    /*Reviews section*/
     #reviews {
         background-color: #F9F5E9;
         padding: 0 10%;
@@ -490,6 +494,7 @@ footer ul li {
         margin: 0;
         padding: 0;
     }
+    /*---------------*/
 
 
 
@@ -533,7 +538,8 @@ footer ul li {
         flex-direction: row;
         gap: 1em;
         padding-bottom: 1em;
-
+        padding-top: 0;
+        padding-left: 0;
     }
 
     div#first-col-logo p {
@@ -548,5 +554,6 @@ footer ul li {
 
     #desc {
         flex-wrap: wrap;
+        padding: 0;
     }
 }
