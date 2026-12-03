@@ -7,15 +7,15 @@ body {
 
 h1 {
     margin: 0;
-    font-size: 30px;
-    padding: 0 18px;
+    font-size: 26px;
+    padding: 0;
     color: #131313;
 }
 
 h2 {
     margin: 0;
     font-size: 20px;
-    padding: 0 0 0 18px;
+    padding: 0;
     color: #131313;
     text-align: center;
 }
@@ -23,14 +23,14 @@ h2 {
 h3 {
     margin: 0;
     font-size: 18px;
-    padding: 0 18px;
+    padding: 0;
 }
 
 h4 {
     margin: 0;
     font-size: 13px;
     font-weight: 400;
-    padding: 0 18px;
+    padding: 0;
     color: #4A4A4A;
 }
 
@@ -51,7 +51,7 @@ nav {
 header {
     margin: 0;
     background: #F9F5E9;
-    padding: 1.5em 0;
+    padding: 1.8em;
 }
 
 header h4 {
@@ -131,6 +131,59 @@ header h4 {
 a {
     text-decoration: none;
     color: inherit;
+}
+/*---------------*/
+
+
+
+/*header-catalog*/
+#head-cat {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0;
+    padding: 1.5em;
+}
+
+#search{
+    margin-top: 1em;
+    max-width: 400px;
+    padding: 10px 12px 10px 40px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    background-image: url('img/search.svg');
+    background-repeat: no-repeat;
+    background-position: 12px center;
+    background-size: 18px 18px;
+}
+/*---------------*/
+
+
+
+/*games-catalog*/
+#games-cat {
+    background-color: #FFE1A6;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2em;
+    padding: 2.5em 2em 2em 2em;
+}
+
+#game-card-cat {
+    flex-direction: column;
+    justify-content: center;
+    max-width: 230px;
+}
+
+#game-card-cat img {
+    width: 100%;
+    height: auto;
+}
+
+div#game-card-cat h3 {
+    text-align: left;
+    font-size: 16px;
 }
 /*---------------*/
 
@@ -262,6 +315,16 @@ footer ul li {
 #col2 p {
     font-weight: 800;
 }
+
+
+
+/*Footer-catalog*/
+footer {
+    background-color: #F9F5E9;
+}
+/*---------------*/
+
+
 
 @media screen and (min-width: 600px) {
     .burg-m {
