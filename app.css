@@ -183,6 +183,7 @@ a {
 }
 
 #game-card-cat {
+    position: relative;
     flex-direction: column;
     justify-content: center;
     max-width: 230px;
@@ -196,6 +197,47 @@ a {
 div#game-card-cat h3 {
     text-align: left;
     font-size: 16px;
+}
+/*---------------*/
+
+
+
+/*games-fav*/
+#games-fav {
+    background-color: #FFE1A6;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2em;
+    padding: 2.5em 2em 2em 2em;
+}
+
+#game-card-fav {
+    flex-direction: column;
+    justify-content: center;
+    max-width: 230px;
+}
+
+div#game-card-fav img {
+    width: 100%;
+    height: auto;
+}
+
+div#game-card-fav h3 {
+    text-align: left;
+    font-size: 16px;
+}
+
+#like-fav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+    height: 30px;
+    width: 30px;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    margin: 7px;
 }
 /*---------------*/
 
@@ -540,7 +582,26 @@ footer#fav{
 
 
     /*games-fav*/
-    
+    #games-fav {
+        background-color: #FFE1A6;
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 2em;
+        padding: 2.5em 10% 2em 10%;
+    }
+
+    #game-card-fav {
+        flex-direction: column;
+        justify-content: center;
+        max-width: 300px;
+    }
+
+    div#game-card-fav h3 {
+        text-align: left;
+        font-size: 16px;
+        font-weight: 600;
+        margin: 0;
+    }
     /*---------------*/
 
 
