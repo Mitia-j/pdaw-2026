@@ -161,6 +161,18 @@ a {
 
 
 
+/*header-fav*/
+#head-cat {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0;
+    padding: 1.5em;
+}
+/*---------------*/
+
+
+
 /*games-catalog*/
 #games-cat {
     background-color: #FFE1A6;
@@ -319,7 +331,15 @@ footer ul li {
 
 
 /*Footer-catalog*/
-footer {
+footer#cat{
+    background-color: #F9F5E9;
+}
+/*---------------*/
+
+
+
+/*Footer-fav*/
+footer#fav{
     background-color: #F9F5E9;
 }
 /*---------------*/
@@ -458,6 +478,69 @@ footer {
         width: auto;
         transform: translateX(-34%);
     }
+    /*---------------*/
+
+
+
+    /*header-catalog*/
+    #head-cat {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: 1.5em 10%;
+    }
+
+    #search {
+        margin-top: 1em;
+        width: 550px;
+        max-width: 100%;
+        padding: 10px 12px 10px 40px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        background-image: url('img/search.svg');
+        background-repeat: no-repeat;
+        background-position: 12px center;
+        background-size: 18px 18px;
+    }
+
+    header#head-cat h1 {
+        margin: 0;
+        padding: 0;
+        font-size: 38px;
+    }
+    /*---------------*/
+
+
+
+    /*games-catalog*/
+    #games-cat {
+        background-color: #FFE1A6;
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 2em;
+        padding: 2.5em 10% 2em 10%;
+    }
+
+    #game-card-cat {
+        flex-direction: column;
+        justify-content: center;
+        max-width: 300px;
+    }
+
+    div#game-card-cat h3 {
+        text-align: left;
+        font-size: 16px;
+        font-weight: 600;
+        margin: 0;
+    }
+    /*---------------*/
+
+
+
+    /*games-fav*/
+    
     /*---------------*/
 
 
