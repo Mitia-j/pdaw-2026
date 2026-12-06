@@ -212,12 +212,13 @@ div#game-card-cat h3 {
 }
 
 #game-card-fav {
+    position: relative;
     flex-direction: column;
     justify-content: center;
     max-width: 230px;
 }
 
-div#game-card-fav img {
+#game-img {
     width: 100%;
     height: auto;
 }
@@ -228,16 +229,22 @@ div#game-card-fav h3 {
 }
 
 #like-fav {
+    height: 28px;
+    width: 28px;
+    transform: translateY(2px);
+}
+
+#back-fav {
+    position: absolute;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #FFFFFF;
-    height: 30px;
-    width: 30px;
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    margin: 7px;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    top: 10px;
+    right: 10px;
+    background-color: #fff;
 }
 /*---------------*/
 
@@ -511,6 +518,11 @@ footer#fav{
         height: 40px;
         align-self: center;
     }
+    
+    #contact-a {
+        display: flex;
+        align-self: center;
+    }
 
     .head-img {
         position: absolute;
@@ -556,6 +568,52 @@ footer#fav{
 
 
 
+    /*header-fav*/
+    #head-fav {
+        display: flex;
+        padding: 1.5em 10%;
+    }
+
+    header#head-fav h1 {
+        margin: 0;
+        padding: 0;
+        font-size: 38px;   
+    }
+    /*---------------*/
+
+
+
+    /*header-contacts*/
+    #head-cont {
+        padding: 1.5em 10%;
+    }
+
+    header#head-cont h2 {
+        text-align: left;
+        margin: 0;
+    }
+
+    #cont-info {
+        display: grid;
+        padding-top: 2em;
+        grid-template-columns: 60px 1fr;
+        gap: 0.5em;
+    }
+
+    #soc-net {
+        display: flex;
+        padding-top: 1.2em;
+        gap: 1em;
+    }
+
+    div#soc-net img {
+        width: 30px;
+        height: auto;
+    }
+    /*---------------*/
+
+
+
     /*games-catalog*/
     #games-cat {
         background-color: #FFE1A6;
@@ -589,11 +647,16 @@ footer#fav{
         gap: 2em;
         padding: 2.5em 10% 2em 10%;
     }
-
+    
     #game-card-fav {
         flex-direction: column;
         justify-content: center;
         max-width: 300px;
+    }
+
+    #game-img {
+        width: 100%;
+        height: auto;
     }
 
     div#game-card-fav h3 {
@@ -602,6 +665,8 @@ footer#fav{
         font-weight: 600;
         margin: 0;
     }
+
+
     /*---------------*/
 
 
